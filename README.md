@@ -4,6 +4,7 @@ A collection of original music tools: instruments that run in the browser and na
 
 | Tool | What it is | Runs on | Try it |
 | --- | --- | --- | --- |
+| **Ranch** | Live loop instrument with a sequenced breakdown, vocal rolls and drop | Web | `bun run dev:ranch` |
 | **Orbit** | Generative synth and sequencer with electronic drums | Web, VST3, Audio Unit, standalone | [orbit.avalla.dev](https://orbit.avalla.dev) · [macOS download](https://github.com/avalla/luma-audio/releases/latest/download/Luma-Orbit-macOS-Universal.zip) |
 | **Acido** | Acid bassline synth with sequencer, drums, song mode and sung vowels | Web | [acido.avalla.dev](https://acido.avalla.dev) |
 | **Luma Studio** | Acido and Orbit on one audio clock, with a shared mixer and sidechain | Web (local for now) | `bun run dev:studio` |
@@ -200,3 +201,13 @@ The ZIP is created at `build/Delivery/Luma-Plugins-macOS-Universal.zip`. The bui
 ## License
 
 The original code in this project is released under the [MIT License](LICENSE). JUCE and other dependencies keep their own licenses, which the MIT License does not replace. JUCE is available under AGPL or a commercial license, so choose and comply with the appropriate license before distributing the plugins.
+
+## Ranch
+
+Run `bun run dev:ranch` and open http://127.0.0.1:8771. The demo synthesizes
+all parts. Load the original 81.75 s take locally to replace the textures with
+short samples at fixed cue points. Other recordings will yield different chops.
+The recording stays in your browser. The pads recall sections on the next beat,
+Auto resumes the arrangement, and Roll latches until you press it again.
+Changing tempo repitches samples. WAV renders one full arrangement using the
+current mix and tempo, excluding manual scene jumps and live rolls.

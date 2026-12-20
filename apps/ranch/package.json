@@ -1,0 +1,9 @@
+{
+  "name": "@luma/ranch",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "bun ../../scripts/serve.ts . 8771",
+    "test": "bun test ./"
+  }
+}

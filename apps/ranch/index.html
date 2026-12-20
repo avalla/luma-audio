@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranch · Luma Audio</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><strong><svg width="35" height="32" viewBox="0 0 35 32" aria-hidden="true"><path stroke="currentColor" stroke-width="4" d="M3 11v11M10 5v22M17 0v32M24 7v18M31 12v8"/></svg> LUMA <span>AUDIO</span></strong>
+<button id="load">＋ Carica take</button><input id="file" type="file" accept="audio/*" hidden>
+<button id="wav">↓ WAV</button></header>
+<section class="transport">
+<div><small>LIVE SAMPLER &nbsp; / &nbsp; 01</small><h1>Ranch<span>.</span></h1></div>
+<label class="tempo">BPM <input id="bpm" type="number" step=".01" min="90" max="165" value="127.13"></label>
+<button id="play">▶ Avvia</button><button id="stop" aria-label="Stop">■</button>
+</section>
+<section class="panel">
+<div class="row"><b id="scene">Groove</b><time id="clock">00:00</time><small id="status">Pronto</small><button id="auto" aria-pressed="true">Auto</button></div>
+<canvas height="136" aria-label="Intensità programmata della sequenza"></canvas>
+<div id="pads"></div>
+</section>
+<section class="deck">
+<article><small>MIXER &nbsp; / &nbsp; 5 CANALI</small><div id="mix"></div></article>
+<article><small>EFFETTI LIVE</small><div id="fx"></div>
+<div class="row"><b>Roll voce</b><small>Durata in beat</small></div>
+<div id="roll"></div></article>
+</section>
+<footer><span id="source">Demo sintetica</span><span>Spazio · Play / Stop &nbsp; &nbsp; 1–7 · Scene</span></footer>
+<p>Seleziona una scena per metterla in loop al prossimo beat. Auto riprende la sequenza. Premi di nuovo il roll per disattivarlo. WAV esporta la sequenza automatica con il mix corrente.</p>
+<p id="info" role="status">Carica la registrazione originale di 81,75 s per campionare accordi e voce in locale.</p>
+</main>
+<script src="engine.js"></script>
+<script src="live.js"></script>
+</html>
